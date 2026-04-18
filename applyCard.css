@@ -1,0 +1,161 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #f0f8ff, #e6f2ff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Bubble styles */
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(0, 186, 181, 0.3);
+  animation: float 20s infinite ease-in-out;
+}
+
+.bubble:nth-child(1) {
+  width: 120px;
+  height: 120px;
+  top: 10%;
+  left: 10%;
+}
+
+.bubble:nth-child(2) {
+  width: 80px;
+  height: 80px;
+  bottom: 15%;
+  left: 15%;
+}
+
+.bubble:nth-child(3) {
+  width: 100px;
+  height: 100px;
+  top: 25%;
+  right: 15%;
+}
+
+.bubble:nth-child(4) {
+  width: 150px;
+  height: 150px;
+  bottom: 10%;
+  right: 10%;
+}
+
+.bubble:nth-child(5) {
+  width: 60px;
+  height: 60px;
+  top: 50%;
+  left: 50%;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+.form-container {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  z-index: 1;
+}
+
+h2 {
+  text-align: center;
+  color: #0abab5;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  color: #2a5d9d;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #0abab5;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  border-color: #4a90e2;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px;
+  margin: 0 5px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn.teal {
+  background-color: #0abab5;
+}
+
+.btn.teal:hover {
+  background-color: #099e9a;
+}
+
+.btn.red {
+  background-color: #e74c3c;
+}
+
+.btn.red:hover {
+  background-color: #c0392b;
+}
+
+.btn.blue {
+  background-color: #2a5d9d;
+}
+
+.btn.blue:hover {
+  background-color: #1f4d88;
+}
+
+.bottom-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.logout-link,
+.home-link {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.logout-link {
+  color: red;
+}
+
+.home-link {
+  color: #0abab5;
+}

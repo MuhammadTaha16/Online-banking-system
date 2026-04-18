@@ -1,0 +1,115 @@
+/* Same body & bubble styles as Funds Transfer */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e8f0ff, #ffffff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(0, 186, 181, 0.3); /* Tiffany Blue */
+  z-index: 0;
+}
+.bubble:nth-child(1) { width: 150px; height: 150px; top: 20%; left: 10%; }
+.bubble:nth-child(2) { width: 200px; height: 200px; top: 70%; left: 70%; }
+.bubble:nth-child(3) { width: 100px; height: 100px; top: 60%; left: 20%; }
+.bubble:nth-child(4) { width: 120px; height: 120px; top: 15%; right: 15%; }
+.bubble:nth-child(5) { width: 180px; height: 180px; bottom: 10%; right: 5%; }
+
+/* Container */
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 700px;
+  z-index: 1;
+  position: relative;
+  text-align: center;
+}
+
+h1 {
+  color: #0abab5; /* Tiffany Blue */
+  margin-bottom: 25px;
+}
+
+/* Table Styles */
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+.transaction-table th,
+.transaction-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  color: #2a5d9d; /* Bahama Blue */
+}
+
+.transaction-table th {
+  background-color: #e8f0ff;
+  color: #0abab5;
+  font-weight: 700;
+}
+
+.transaction-table tbody tr:hover {
+  background-color: #f0f8ff;
+}
+
+.success {
+  color: #2a9d8f; /* greenish for success */
+  font-weight: 600;
+}
+
+.failed {
+  color: #f44336; /* red for failed */
+  font-weight: 600;
+}
+
+/* Go to Home Link */
+.home-link {
+  display: inline-block;
+  margin: 25px 0 10px 0;
+  padding: 12px 25px;
+  background-color: #0abab5; /* Tiffany Blue */
+  color: white;
+  font-weight: 600;
+  border-radius: 16px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.home-link i {
+  margin-right: 10px;
+}
+
+.home-link:hover {
+  background-color: #2a5d9d; /* Bahama Blue */
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(42, 93, 157, 0.4);
+}
+
+/* Logout Link */
+.logout-link {
+  display: block;
+  margin-top: 15px;
+  text-align: center;
+  color: red;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logout-link:hover {
+  text-decoration: underline;
+}

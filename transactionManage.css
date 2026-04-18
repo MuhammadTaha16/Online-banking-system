@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e8f0ff, #ffffff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(0, 186, 181, 0.3);
+  z-index: 0;
+}
+.bubble:nth-child(1) { width: 150px; height: 150px; top: 20%; left: 10%; }
+.bubble:nth-child(2) { width: 200px; height: 200px; top: 70%; left: 70%; }
+.bubble:nth-child(3) { width: 100px; height: 100px; top: 60%; left: 20%; }
+.bubble:nth-child(4) { width: 120px; height: 120px; top: 15%; right: 15%; }
+.bubble:nth-child(5) { width: 180px; height: 180px; bottom: 10%; right: 5%; }
+
+.monitor-container {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 900px;
+  z-index: 1;
+  position: relative;
+  text-align: center;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  background-color: #0abab5;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+  font-size: 28px;
+  box-shadow: 0 6px 15px rgba(10, 171, 181, 0.4);
+}
+
+h2 {
+  color: #0abab5;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+thead {
+  background-color: #0abab5;
+  color: white;
+}
+
+thead th {
+  padding: 12px;
+  text-align: left;
+}
+
+tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 14px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.status.success {
+  background-color: #27ae60;
+  color: white;
+}
+
+.status.pending {
+  background-color: #f39c12;
+  color: white;
+}
+
+.status.failed {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.bottom-links {
+  display: flex;
+  justify-content: space-between;
+}
+
+.home-link,
+.logout-link {
+  color: #2a5d9d;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.home-link:hover,
+.logout-link:hover {
+  text-decoration: underline;
+}

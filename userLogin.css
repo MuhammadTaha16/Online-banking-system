@@ -1,0 +1,123 @@
+/* ===== Global Body Settings ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/d/dd/Bank_of_America_Corporate_Center.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* ===== Overlay for darkened background ===== */
+.overlay {
+    background-color: rgba(15, 35, 43, 0.8); /* Semi-transparent navy */
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* ===== Main Bank Heading ===== */
+.main-heading {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 20px;
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+/* ===== Login Form Container ===== */
+.login-container {
+    background-color: rgba(42, 93, 157, 0.88); /* Deep blue */
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    width: 100%;
+    max-width: 400px;
+    color: white;
+    text-align: center;
+    z-index: 1;
+}
+
+/* ===== Login Title ===== */
+.login-container h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* ===== Label and Input Styling ===== */
+.login-container label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: #f2f2f2;
+}
+
+/* ===== Submit Button ===== */
+.login-container button {
+    margin-top: 25px;
+    padding: 12px;
+    width: 100%;
+    background-color: #0abab5; /* Tiffany Blue */
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+    background-color: #2a5d9d; /* Darker blue */
+}
+
+/* ===== Registration Link Text ===== */
+.register-link {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #f0f0f0;
+}
+
+.register-link a {
+    color: #eeeeee;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    color: #b3ff00;
+    text-decoration: underline;
+}
+.buttonColor{
+  background-color: #0abab5;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 5px;
+    margin: 10px 0; /* Adjust margin as needed */
+}
+

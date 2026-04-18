@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e8f0ff, #ffffff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Background Bubbles (Still) */
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(0, 186, 181, 0.3); /* Tiffany Blue */
+  z-index: 0;
+}
+.bubble:nth-child(1) { width: 150px; height: 150px; top: 20%; left: 10%; }
+.bubble:nth-child(2) { width: 200px; height: 200px; top: 70%; left: 70%; }
+.bubble:nth-child(3) { width: 100px; height: 100px; top: 60%; left: 20%; }
+.bubble:nth-child(4) { width: 120px; height: 120px; top: 15%; right: 15%; }
+.bubble:nth-child(5) { width: 180px; height: 180px; bottom: 10%; right: 5%; }
+
+/* Form Container */
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  z-index: 1;
+  position: relative;
+  text-align: center;
+}
+
+h1 {
+  color: #0abab5; /* Tiffany Blue */
+  margin-bottom: 20px;
+}
+
+.transfer-form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  text-align: left;
+  margin: 10px 0 5px;
+  font-weight: 600;
+  color: #2a5d9d; /* Bahama Blue */
+}
+
+input, select {
+  padding: 10px;
+  border: 2px solid #0abab5;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #2a5d9d;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn {
+  background-color: #0abab5;
+  color: white;
+}
+
+.submit-btn:hover {
+  background-color: #099a95;
+}
+
+.cancel-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #d32f2f;
+}
+
+.balance-btn {
+  background-color: #2a5d9d;
+  color: white;
+}
+
+.balance-btn:hover {
+  background-color: #204a7e;
+}
+
+/* Logout Link */
+.logout-link {
+  display: block;
+  margin-top: 30px;
+  text-align: center;
+  color: red;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logout-link:hover {
+  text-decoration: underline;
+}

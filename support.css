@@ -1,0 +1,104 @@
+/* General Body & Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e8f0ff, #ffffff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Bubble Backgrounds */
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(0, 186, 181, 0.3); /* Tiffany Blue */
+  z-index: 0;
+}
+.bubble:nth-child(1) { width: 150px; height: 150px; top: 20%; left: 10%; }
+.bubble:nth-child(2) { width: 200px; height: 200px; top: 70%; left: 70%; }
+.bubble:nth-child(3) { width: 100px; height: 100px; top: 60%; left: 20%; }
+.bubble:nth-child(4) { width: 120px; height: 120px; top: 15%; right: 15%; }
+.bubble:nth-child(5) { width: 180px; height: 180px; bottom: 10%; right: 5%; }
+
+/* Main Container */
+.form-container {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 600px;
+  z-index: 1;
+  position: relative;
+  text-align: center;
+}
+
+/* Heading */
+h2 {
+  color: #0abab5;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+/* Support Details */
+.support-item {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.support-item strong {
+  color: #2a5d9d;
+}
+
+.support-item a {
+  color: #0abab5;
+  text-decoration: none;
+}
+
+.support-item a:hover {
+  text-decoration: underline;
+}
+
+/* FAQ Section */
+.faq {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.faq h3 {
+  color: #0abab5;
+  margin-bottom: 10px;
+}
+
+.faq p {
+  margin: 5px 0 15px;
+  color: #333;
+}
+
+.faq ul {
+  padding-left: 20px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Bottom Links */
+.bottom-links {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.logout-link,
+.home-link {
+  color: #2a5d9d;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logout-link:hover,
+.home-link:hover {
+  text-decoration: underline;
+}

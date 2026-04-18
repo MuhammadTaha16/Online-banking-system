@@ -1,0 +1,148 @@
+/* Same body & bubble styles as previous pages */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e8f0ff, #ffffff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(0, 186, 181, 0.3);
+  z-index: 0;
+}
+.bubble:nth-child(1) { width: 150px; height: 150px; top: 20%; left: 10%; }
+.bubble:nth-child(2) { width: 200px; height: 200px; top: 70%; left: 70%; }
+.bubble:nth-child(3) { width: 100px; height: 100px; top: 60%; left: 20%; }
+.bubble:nth-child(4) { width: 120px; height: 120px; top: 15%; right: 15%; }
+.bubble:nth-child(5) { width: 180px; height: 180px; bottom: 10%; right: 5%; }
+
+/* Container */
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 500px;
+  z-index: 1;
+  position: relative;
+  text-align: center;
+}
+
+h1 {
+  color: #0abab5; /* Tiffany Blue */
+  margin-bottom: 30px;
+}
+
+/* Form Styles */
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.profile-form label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #2a5d9d; /* Bahama Blue */
+}
+
+.profile-form input[type="text"],
+.profile-form input[type="email"],
+.profile-form input[type="tel"],
+.profile-form textarea {
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 2px solid #e8f0ff;
+  border-radius: 10px;
+  font-size: 16px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: border-color 0.3s ease;
+}
+
+.profile-form input[type="text"]:focus,
+.profile-form input[type="email"]:focus,
+.profile-form input[type="tel"]:focus,
+.profile-form textarea:focus {
+  outline: none;
+  border-color: #0abab5;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Save Changes Button */
+.save-btn {
+  background-color: #0abab5;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  flex-grow: 1;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.save-btn:hover {
+  background-color: #2a5d9d;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(42, 93, 157, 0.4);
+}
+
+/* Go to Home Link */
+.home-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: #0abab5;
+  color: white;
+  font-weight: 600;
+  border-radius: 16px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.home-link i {
+  margin-right: 8px;
+}
+
+.home-link:hover {
+  background-color: #2a5d9d;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(42, 93, 157, 0.4);
+}
+
+/* Logout Link */
+.logout-link {
+  color: red;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  cursor: pointer;
+  flex-grow: 1;
+  text-align: center;
+}
+
+.logout-link:hover {
+  text-decoration: underline;
+  background-color: #f8d7da;
+  color: #a4161a;
+}
